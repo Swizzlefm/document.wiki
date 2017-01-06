@@ -1,0 +1,1 @@
+Copyright &copy; 2016-2017 [Swizzle Global](http://www.getswizzle.com).
