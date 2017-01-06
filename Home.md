@@ -42,6 +42,7 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
         1. [한글 위키피디아 설명](https://ko.wikipedia.org/wiki/%EC%9E%A0%EC%9E%AC_%EB%94%94%EB%A6%AC%ED%81%B4%EB%A0%88_%ED%95%A0%EB%8B%B9)
         1. [소스 코드 - JGibbLDA](http://jgibblda.sourceforge.net/)
         1. [논문 링크 - [Blei03] D. Blei, A. Ng, and M. Jordan: Latent Dirichlet Allocation, Journal of Machine Learning Research (2003)](https://www.cs.princeton.edu/~blei/papers/BleiNgJordan2003.pdf)
+
 1. 형태소 분석기 (Morpheme Analyzer)
     1. 기술 설명
         1. 언어의 의미 단위로 단어를 불필요한 조사 등을 분리하기 위해 사용
@@ -53,9 +54,11 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
         1. 서울대학교 IDS 연구실에서 개발한 자연어처리 모듈
         1. 저장된 말뭉치의 통계 데이터를 활용해 다양한 방식으로 통계정보 조회
         1. [프로젝트 링크](http://kkma.snu.ac.kr)
+
 1. TF-IDF
     1. 단어의 발생 빈도를 활용해 단어와 문서의 중요도를 계산하는 방법
     1. [한국어 위키피디아 링크](https://ko.wikipedia.org/wiki/TF-IDF)
+
 1. 텍스트 분류기
     1. 기술 설명
         1. 문서를 특정 분류 기준에 부합하도록 분류하는 기법
@@ -71,7 +74,6 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
             1. 나이브 베이즈 분류기
             1. [한글 위키 문서 링크](https://ko.wikipedia.org/wiki/%EB%82%98%EC%9D%B4%EB%B8%8C_%EB%B2%A0%EC%9D%B4%EC%A6%88_%EB%B6%84%EB%A5%98)
             1. [문서 링크](http://www.nltk.org/_modules/nltk/classify/naivebayes.html)
-            
     1. gensim
         1. 워드를 벡터화해 사용하는 파이썬 딥러닝 라이브러리
         1. [문서 링크](https://radimrehurek.com/gensim/models/word2vec.html)
