@@ -80,3 +80,16 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
     1. Watson NLC
         1. Natural Language Classifier for Watson
         1. [사이트 링크](https://www.ibm.com/watson/developercloud/nl-classifier.html)
+        
+## Used Watson Bluemix APIs
+1. API list
+    1. AlchemyLanguage
+        1. Sentiment
+            1. 문서의 감정요소를 찾아냄
+        1. Taxonomy
+            1. 문서의 카테고리를 찾아냄
+        1. [문서 링크](https://www.ibm.com/watson/developercloud/alchemy-language.html)
+    1. Tone Analyzer
+        1. 문서에 포함된 의도를 알아냄
+        1. [문서 링크](https://www.ibm.com/watson/developercloud/tone-analyzer.html)
+   
