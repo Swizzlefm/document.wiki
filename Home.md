@@ -50,10 +50,21 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
     1. KoNLPy
         1. 파이썬 한국어 NLP 모듈
         1. [KoNLPy 문서 링크](http://konlpy.org)
+        1. Twitter, KKoma, Mecab, Komoran
     1. 꼬꼬마 프로젝트
         1. 서울대학교 IDS 연구실에서 개발한 자연어처리 모듈
         1. 저장된 말뭉치의 통계 데이터를 활용해 다양한 방식으로 통계정보 조회
         1. [프로젝트 링크](http://kkma.snu.ac.kr)
+    1. Twitter Korean Text
+        1. 트위터에서 만든 오픈소스 한국어 처리기 
+        1. [깃헙 링크](https://github.com/twitter/twitter-korean-text)
+    1. MeCab : Yet Another Part-of-Speech and Morphological Analyzer
+        1. 교토대학 NTT 연구소에서 만든 오픈소스 형태소 분석 엔진
+        1. 언어, 사전 코퍼스에 의존하지 않는 범용적인 설계를 기본방침으로 함
+        1. MeCab 한국어 버전 작업은 [은전한닢 프로젝트](http://eunjeon.blogspot.kr)에서 진행
+    1. Komoran
+        1. Shineware 에서 만든 오픈소스 형태소 분석기
+        1. [2.4 버전 링크](http://shineware.tistory.com/entry/KOMORAN-ver-24)
 
 1. TF-IDF
     1. 단어의 발생 빈도를 활용해 단어와 문서의 중요도를 계산하는 방법
@@ -80,6 +91,14 @@ Watson 과 같은 외부 API들과의 시너지도 극대화 할 수 있다. 이
     1. Watson NLC
         1. Natural Language Classifier for Watson
         1. [사이트 링크](https://www.ibm.com/watson/developercloud/nl-classifier.html)
+    1. Tensor Flow Classifier API
+        1. Neural Network Classifier using Restricted Boltzmann machine
+        1. RBM(Restricted Boltzmann Machine)
+            1. 통계적 분포를 학습하는 [인공신경망](https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D) 초기모델 중 하나
+        1. Sigmoid function
+            1. [위키 링크](https://en.wikipedia.org/wiki/Sigmoid_function)
+        1. Softmax function
+            1. [위키 링크](https://en.wikipedia.org/wiki/Softmax_function)
         
 ## Used Watson Bluemix APIs
 1. API list
